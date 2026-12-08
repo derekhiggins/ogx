@@ -1899,7 +1899,7 @@ wheels = [
 
 [[package]]
 name = "llama-stack"
-version = "0.2.22.9+rhai0"
+version = "0.2.22.10+rhai0"
 source = { editable = "." }
 dependencies = [
     { name = "aiohttp" },
